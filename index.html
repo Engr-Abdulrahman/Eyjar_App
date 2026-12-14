@@ -1551,8 +1551,7 @@
     <script>
         const EXPIRY_DATE = "2026-12-17";
 
-
-         let recentPaymentsTable = [
+ let recentPaymentsTable = [
 { id: 1, date: "2026-12-13", tenantName: "محمد الأمين عربي محمد", apartment: "ع.40 / 1", amount: 1083, type: "تحويل بنكي", description: "حوالة داخلية واردة بـSR 1083 | لـ1002 | من4431;محمد الأمين عربي محمد أحمد | 26/12/9 03:19", monthlyRent: 1083, overdueAfter: 1084.39999999999, tillDate: "2027-01-01" },
 { id: 2, date: "2026-12-13", tenantName: "حاتم عبدالحميد السيد ضيف", apartment: "ع.40 / 5", amount: 1500, type: "تحويل بنكي", description: "حوالة داخلية واردة بـSR 1500 | لـ1002 | من3737;حاتم ضيف | 26/12/9 18:04", monthlyRent: 1500, overdueAfter: 0, tillDate: "2027-01-01" },
 { id: 3, date: "2026-12-13", tenantName: "مختار حسين عبدالستار", apartment: "ع.سلطانة / 111", amount: 550, type: "تحويل بنكي", description: "حوالة داخلية واردة بـSR 550 | لـ1004 | من6804;محمود البربرى | 26/12/10 17:36", monthlyRent: 550, overdueAfter: 0, tillDate: "2027-01-01" },
@@ -1651,7 +1650,7 @@
 { id: 96, date: "2026-12-01", tenantName: "محمد مازن محمد عدنان الخن", apartment: "ع.80 / 11", amount: 2500, type: "تسليم نقدي", description: "تسليم نقدي: من محمد مازن محمد عدنان | 2500 رس | سند رقم 6467 بتاريخ 01 ديسمبر [تم تسليم م. حسين المبلغ لتحويله إلى حساب العمارة].", monthlyRent: 1417, overdueAfter: -10750, tillDate: "2027-03-01" },
 { id: 97, date: "2026-12-01", tenantName: "محمد عبدالواحد عبدالواسع وصي", apartment: "ع.84 / 4", amount: 1667, type: "منصة إيجار", description: "MAHMADA ABDALWASAA - WASAY | 10176193238 | رقم الفاتورة: 2608126691551 | في: 2026-12-01 | مبلغ 1667 SAR", monthlyRent: 1667, overdueAfter: -1.66666666666424, tillDate: "2027-01-01" },
 { id: 98, date: "2026-12-01", tenantName: "حسام جمال صلاح محمد", apartment: "ع.سلطانة / 204", amount: 700, type: "منصة إيجار", description: "حسام جمال صلاح محمد | 10319551237 | رقم الفاتورة: 2611203552518 | في: 2026-12-01 | مبلغ 700 SAR", monthlyRent: 700, overdueAfter: -125, tillDate: "2027-01-01" },
-{ id: 99, date: "2026-12-01", tenantName: "فهد محمد مطر الحربي", apartment: "ع.43 / 204", amount: 850, type: "منصة إيجار", description: "فهد محمد مطر الحربي | 10758547521 | رقم الفاتورة: 2512152654233 | في: 2026-12-01 | مبلغ 850 SAR", monthlyRent: 850, overdueAfter: -850, tillDate: "2026-12-13" },
+{ id: 99, date: "2026-12-01", tenantName: "فهد محمد مطر الحربي", apartment: "ع.43 / 204", amount: 850, type: "منصة إيجار", description: "فهد محمد مطر الحربي | 10758547521 | رقم الفاتورة: 2512152654233 | في: 2026-12-01 | مبلغ 850 SAR", monthlyRent: 850, overdueAfter: 0, tillDate: "2027-01-13" },
 { id: 100, date: "2026-12-01", tenantName: "محمد إبراهيم شريف حسن", apartment: "ع.84 / 1", amount: 1000, type: "منصة إيجار", description: "محمد ابراهيم شريف حسن | 10233838889 | رقم الفاتورة: 2606263650944 | في: 2026-12-01 | مبلغ 1000 SAR", monthlyRent: 1000, overdueAfter: 700, tillDate: "2027-01-01" },
 { id: 101, date: "2026-12-01", tenantName: "محمد جميل محمد نظير", apartment: "ع.84 / 3", amount: 1667, type: "منصة إيجار", description: "MUHAMMED JAMIL MUHAMMAD NAZIR | 10060256930 | رقم الفاتورة: 2608031935238 | في: 2026-12-01 | مبلغ 1667 SAR", monthlyRent: 1667, overdueAfter: -0.666666666664241, tillDate: "2027-01-01" },
 { id: 102, date: "2026-12-01", tenantName: "فيصل محمد سالم الشهري", apartment: "ع.35 / 7", amount: 2000, type: "منصة إيجار", description: "فيصل محمد سالم الشهري | 10291598853 | رقم الفاتورة: 2609094767772 | في: 2026-12-01 | مبلغ 2000 SAR", monthlyRent: 2000, overdueAfter: 0, tillDate: "2027-01-08" },
@@ -1814,7 +1813,7 @@
 { id: 259, date: "2026-10-31", tenantName: "عبدالعزيز عيسي عمر", apartment: "ع.93 / 15", amount: 1400, type: "تسليم نقدي", description: "تسليم نقدي: من عبدالعزيز عيسى عمر | 1400 رس | سند رقم 6439 بتاريخ 31 أكتوبر.", monthlyRent: 1333, overdueAfter: 1333.33333333333, tillDate: "2027-01-01" },
 { id: 260, date: "2026-10-31", tenantName: "حمزة طارق عبدالمالك", apartment: "ع.93 / 6", amount: 1500, type: "منصة إيجار", description: "حمزه طارق عبدالمالك | 10057845484 | رقم الفاتورة: 2512073573133 | في: 2026-10-31 | مبلغ 1500 SAR", monthlyRent: 1250, overdueAfter: -1250, tillDate: "2027-01-08" },
 { id: 261, date: "2026-10-30", tenantName: "محمد عبداللطيف الحربي", apartment: "ع.43 / 203", amount: 850, type: "منصة إيجار", description: "محمد عبداللطيف شديد الحربي | 10247532009 | رقم الفاتورة: 2601098797427 | في: 2026-10-30 | مبلغ 850 SAR", monthlyRent: 850, overdueAfter: 850, tillDate: "2027-01-01" },
-{ id: 262, date: "2026-10-30", tenantName: "فهد محمد مطر الحربي", apartment: "ع.43 / 204", amount: 850, type: "منصة إيجار", description: "فهد محمد مطر الحربي | 10758547521 | رقم الفاتورة: 2512152654233 | في: 2026-10-30 | مبلغ 850 SAR", monthlyRent: 850, overdueAfter: -850, tillDate: "2026-12-13" },
+{ id: 262, date: "2026-10-30", tenantName: "فهد محمد مطر الحربي", apartment: "ع.43 / 204", amount: 850, type: "منصة إيجار", description: "فهد محمد مطر الحربي | 10758547521 | رقم الفاتورة: 2512152654233 | في: 2026-10-30 | مبلغ 850 SAR", monthlyRent: 850, overdueAfter: 0, tillDate: "2027-01-13" },
 { id: 263, date: "2026-10-30", tenantName: "محمد محمود عبدالعظيم عبدالرحمن", apartment: "ع.43 / 402", amount: 1000, type: "منصة إيجار", description: "محمد محمود عبدالعظيم عبدالرحمن | 10125690978 | رقم الفاتورة: 2608045767252 | في: 2026-10-30 | مبلغ 1000 SAR", monthlyRent: 1000, overdueAfter: 250, tillDate: "2027-01-03" },
 { id: 264, date: "2026-10-30", tenantName: "عزت إبراهيم عبدالنعيم عبدالصمد", apartment: "ع.51 / 2", amount: 2000, type: "منصة إيجار", description: "عزت ابراهيم عبد النعيم عبد الصمد | 10544013523 | رقم الفاتورة: 2608294192133 | في: 2026-10-30 | مبلغ 2000 SAR", monthlyRent: 1000, overdueAfter: 1000, tillDate: "2027-01-01" },
 { id: 265, date: "2026-10-29", tenantName: "احمد إبراهيم الدغيدي ع43غ411", apartment: "ع.43 / 410 | 411 سابقا", amount: 3600, type: "تحويل بنكي", description: "حوالة داخلية واردة بـSR 3600 | لـ1812 | من7922;احمد الدغيدى | 26/10/28 14:41", monthlyRent: 1000, overdueAfter: -3600, tillDate: "2027-01-01" },
@@ -1948,7 +1947,7 @@
 { id: 393, date: "2026-10-03", tenantName: "محمد فريد العيسوي", apartment: "ع.43 / 307", amount: 600, type: "تحويل بنكي", description: "حوالة داخلية واردة بـSR 600 | لـ1812 | من6251;محمد العيسوى | 26/10/2 08:17", monthlyRent: 600, overdueAfter: 0, tillDate: "2027-01-03" },
 { id: 394, date: "2026-10-03", tenantName: "مريم احمد محمد فال احمد سيدي فال", apartment: "ع.33 / 5", amount: 2166, type: "تحويل بنكي", description: "حوالة داخلية واردة بـSR 2166 | لـ0332 | من5788;احمد بن محمدفال بن الشيخ احمد سيدي بابا | 26/10/2 12:03", monthlyRent: 2167, overdueAfter: -560.333333333336, tillDate: "2026-12-15" },
 { id: 395, date: "2026-10-03", tenantName: "وسيم واجد حسين", apartment: "ع.سلطانة / شقة 3 فيلا", amount: 900, type: "تحويل بنكي", description: "حوالة محلية واردة بـSR 900 | لـ1004 | من5507;مؤسسة اعمار الغالية للديكور | 26/10/2 15:02", monthlyRent: 900, overdueAfter: 0, tillDate: "2027-01-01" },
-{ id: 396, date: "2026-10-03", tenantName: "مصطفى إبراهيم سالم إبراهيم", apartment: "ع.سلطانة / 210", amount: 600, type: "تحويل بنكي", description: "حوالة محلية واردة بـSR 600 | لـ1004 | من6000;MOUSTAFA IBRAHIM SALEM IBRAHIM | 26/10/2 17:19", monthlyRent: 600, overdueAfter: 600, tillDate: "2026-12-13" },
+{ id: 396, date: "2026-10-03", tenantName: "مصطفى إبراهيم سالم إبراهيم", apartment: "ع.سلطانة / 210", amount: 600, type: "تحويل بنكي", description: "حوالة محلية واردة بـSR 600 | لـ1004 | من6000;MOUSTAFA IBRAHIM SALEM IBRAHIM | 26/10/2 17:19", monthlyRent: 600, overdueAfter: 1200, tillDate: "2027-01-13" },
 { id: 397, date: "2026-10-03", tenantName: "أحمد علي السيد الدبيكي", apartment: "ع.سلطانة / 407", amount: 600, type: "تحويل بنكي", description: "حوالة داخلية واردة بـSR 600 | لـ1004 | من8815;احمد الدبيكى | 26/10/2 17:30", monthlyRent: 600, overdueAfter: 600, tillDate: "2027-01-01" },
 { id: 398, date: "2026-10-03", tenantName: "حسناء سيد محمد زكي", apartment: "ع.43 / 107", amount: 700, type: "تحويل بنكي", description: "حوالة محلية واردة بـSR 700 | لـ1812 | من9001;حسناء سيد محمد زكى | 26/10/2 17:47", monthlyRent: 700, overdueAfter: 0, tillDate: "2027-01-01" },
 { id: 399, date: "2026-10-03", tenantName: "وليد محمد عبدالقادر", apartment: "ع.84 / 2", amount: 1000, type: "تحويل بنكي", description: "حوالة داخلية واردة بـSR 1000 | لـ8822 | من8193;وليد عبدالقادر | 26/10/2 22:35", monthlyRent: 1000, overdueAfter: 0, tillDate: "2027-01-01" },
@@ -1985,7 +1984,7 @@
 { id: 430, date: "2026-09-30", tenantName: "أمجد حسين عباس عبدالعال", apartment: "ع.سلطانة / 104", amount: 650, type: "تحويل بنكي", description: "حوالة داخلية واردة بـSR 650 | لـ1004 | من3174;امجد عبدالعال | 26/9/30 10:30", monthlyRent: 650, overdueAfter: 0, tillDate: "2027-01-01" },
 { id: 431, date: "2026-09-30", tenantName: "حسن عبداللطيف الحرايري", apartment: "ع.43 / 106", amount: 750, type: "تحويل بنكي", description: "حوالة داخلية واردة بـSR 750 | لـ1812 | من3640;حسن عبداللطيف الحرايرى | 26/9/30 11:35", monthlyRent: 750, overdueAfter: 1900, tillDate: "2027-01-01" },
 { id: 432, date: "2026-09-30", tenantName: "عايض فارس بن عايض الرشيدي", apartment: "ع.43 / 304", amount: 1000, type: "منصة إيجار", description: "عايض فارس بن عايض الرشيدي | 10122487507 | رقم الفاتورة: 2604237789348 | في: 2026-09-30 | مبلغ 1000 SAR", monthlyRent: 1000, overdueAfter: 2500, tillDate: "2027-01-01" },
-{ id: 433, date: "2026-09-30", tenantName: "فهد محمد مطر الحربي", apartment: "ع.43 / 204", amount: 850, type: "منصة إيجار", description: "فهد محمد مطر الحربي | 10758547521 | رقم الفاتورة: 2512152654233 | في: 2026-09-30 | مبلغ 850 SAR", monthlyRent: 850, overdueAfter: -850, tillDate: "2026-12-13" },
+{ id: 433, date: "2026-09-30", tenantName: "فهد محمد مطر الحربي", apartment: "ع.43 / 204", amount: 850, type: "منصة إيجار", description: "فهد محمد مطر الحربي | 10758547521 | رقم الفاتورة: 2512152654233 | في: 2026-09-30 | مبلغ 850 SAR", monthlyRent: 850, overdueAfter: 0, tillDate: "2027-01-13" },
 { id: 434, date: "2026-09-30", tenantName: "محمد إبراهيم شريف حسن", apartment: "ع.84 / 1", amount: 1000, type: "منصة إيجار", description: "محمد ابراهيم شريف حسن | 10233838889 | رقم الفاتورة: 2606263650944 | في: 2026-09-30 | مبلغ 1000 SAR", monthlyRent: 1000, overdueAfter: 700, tillDate: "2027-01-01" },
 { id: 435, date: "2026-09-30", tenantName: "محمود فتحي عبدالخالق الجندي", apartment: "ع.43 / 201", amount: 1500, type: "منصة إيجار", description: "محمود فتحي عبدالخالق الجندى | 10467438823 | رقم الفاتورة: 2607024902860 | في: 2026-09-30 | مبلغ 1500 SAR", monthlyRent: 1500, overdueAfter: 0, tillDate: "2027-01-01" },
 { id: 436, date: "2026-09-30", tenantName: "محمد محمود عبدالعظيم عبدالرحمن", apartment: "ع.43 / 402", amount: 1000, type: "منصة إيجار", description: "محمد محمود عبدالعظيم عبدالرحمن | 10125690978 | رقم الفاتورة: 2608045767252 | في: 2026-09-30 | مبلغ 1000 SAR", monthlyRent: 1000, overdueAfter: 250, tillDate: "2027-01-03" },
@@ -2171,7 +2170,7 @@
 { id: 616, date: "2026-09-01", tenantName: "محمد مسعد محمد محمد", apartment: "ع.43 / 401", amount: 3600, type: "منصة إيجار", description: "محمد مسعد محمد محمد | 10788955484 | رقم الفاتورة: 2605260685510 | في: 2026-09-01 | مبلغ 3600 SAR", monthlyRent: 1200, overdueAfter: 0, tillDate: "2027-03-01" },
 { id: 617, date: "2026-09-01", tenantName: "هشام إبراهيم الحسيني الخولي", apartment: "ع.66 / 4", amount: 8501, type: "منصة إيجار", description: "هشام ابراهيم الحسيني الخولي | 10950904173 | رقم الفاتورة: 2603096086395 | في: 2026-09-01 | مبلغ 8501 SAR", monthlyRent: 1417, overdueAfter: -2, tillDate: "2027-03-08" },
 { id: 618, date: "2026-08-31", tenantName: "سامي الصادق أحمد خلف الله", apartment: "ع.43 / 407", amount: 700, type: "تسليم نقدي", description: "تسليم نقدي: من سامي الصادق أحمد (محمد أفضل منير) | 700 رس | سند رقم 5538 بتاريخ 31 أغسطس سبتمبر [تم تسليم م. حسين المبلغ لتحويله إلى حساب العمارة].", monthlyRent: 700, overdueAfter: -25, tillDate: "2027-01-01" },
-{ id: 619, date: "2026-08-30", tenantName: "مصطفى إبراهيم سالم إبراهيم", apartment: "ع.سلطانة / 210", amount: 600, type: "تحويل بنكي", description: "حوالة محلية واردة بـSR 600 | لـ1004 | من6000;MOUSTAFA IBRAHIM SALEM IBRAHIM | 26/8/30 02:17", monthlyRent: 600, overdueAfter: 600, tillDate: "2026-12-13" },
+{ id: 619, date: "2026-08-30", tenantName: "مصطفى إبراهيم سالم إبراهيم", apartment: "ع.سلطانة / 210", amount: 600, type: "تحويل بنكي", description: "حوالة محلية واردة بـSR 600 | لـ1004 | من6000;MOUSTAFA IBRAHIM SALEM IBRAHIM | 26/8/30 02:17", monthlyRent: 600, overdueAfter: 1200, tillDate: "2027-01-13" },
 { id: 620, date: "2026-08-30", tenantName: "مؤيد ماجد عيدروس عبدالكريم", apartment: "ع.68 / بدروم", amount: 4500, type: "تحويل بنكي", description: "حوالة داخلية واردة بـSR 4500 | لـ0998 | من3693;بسام جابر | 26/8/30 09:05", monthlyRent: 750, overdueAfter: 0, tillDate: "2027-02-01" },
 { id: 621, date: "2026-08-30", tenantName: "محمد وقفي احمد الطوانسي", apartment: "ع.43 / 102", amount: 1200, type: "تحويل بنكي", description: "حوالة داخلية واردة بـSR 1200 | لـ1812 | من4142;محمد الطوانسى | 26/8/30 11:18", monthlyRent: 1200, overdueAfter: 0, tillDate: "2027-01-01" },
 { id: 622, date: "2026-08-30", tenantName: "موفق سليم توفيق سماره", apartment: "ع.43 / 301", amount: 1100, type: "تحويل بنكي", description: "حوالة محلية واردة بـSR 1100 | لـ1812 | من0110;موفق سليم توفيق سماره | 26/8/30 16:54", monthlyRent: 1300, overdueAfter: 0, tillDate: "2027-01-01" },
@@ -2179,7 +2178,7 @@
 { id: 624, date: "2026-08-30", tenantName: "عزت إبراهيم عبدالنعيم عبدالصمد", apartment: "ع.51 / 2", amount: 1000, type: "منصة إيجار", description: "عزت ابراهيم عبد النعيم عبد الصمد | 10544013523 | رقم الفاتورة: 2608294192133 | في: 2026-08-30 | مبلغ 1000 SAR", monthlyRent: 1000, overdueAfter: 1000, tillDate: "2027-01-01" },
 { id: 625, date: "2026-08-29", tenantName: "أكمادسودين نسالي سولماري", apartment: "ع.سلطانة / 301", amount: 700, type: "تحويل بنكي", description: "حوالة داخلية واردة بـSR 700 | لـ1004 | من6170;اكمادسودين سولماري | 26/8/28 09:40", monthlyRent: 700, overdueAfter: 0, tillDate: "2027-01-01" },
 { id: 626, date: "2026-08-29", tenantName: "سليمان عبدالله محمد طاهر", apartment: "ع.86 / 4", amount: 1667, type: "منصة إيجار", description: "SOULEYMAN ABDALLAH MAHAMAT TAHIR | 10856321208 | رقم الفاتورة: 2605199982662 | في: 2026-08-29 | مبلغ 1667 SAR", monthlyRent: 1667, overdueAfter: -2.33333333333212, tillDate: "2027-01-01" },
-{ id: 627, date: "2026-08-29", tenantName: "فهد محمد مطر الحربي", apartment: "ع.43 / 204", amount: 850, type: "منصة إيجار", description: "فهد محمد مطر الحربي | 10758547521 | رقم الفاتورة: 2512152654233 | في: 2026-08-29 | مبلغ 850 SAR", monthlyRent: 850, overdueAfter: -850, tillDate: "2026-12-13" },
+{ id: 627, date: "2026-08-29", tenantName: "فهد محمد مطر الحربي", apartment: "ع.43 / 204", amount: 850, type: "منصة إيجار", description: "فهد محمد مطر الحربي | 10758547521 | رقم الفاتورة: 2512152654233 | في: 2026-08-29 | مبلغ 850 SAR", monthlyRent: 850, overdueAfter: 0, tillDate: "2027-01-13" },
 { id: 628, date: "2026-08-29", tenantName: "فاطمة ثابت حامد الجهني", apartment: "ع.68 / 3", amount: 1500, type: "منصة إيجار", description: "فاطمه ثابت حامد الجهني | 10640859243 | رقم الفاتورة: 2605207261223 | في: 2026-08-29 | مبلغ 1500 SAR", monthlyRent: 1500, overdueAfter: 167, tillDate: "2027-01-01" },
 { id: 629, date: "2026-08-27", tenantName: "احمد محمد عبدالعزيز أحمد", apartment: "ع.سلطانة / 209", amount: 550, type: "تحويل بنكي", description: "حوالة داخلية واردة بـSR 550 | لـ1004 | من5841;احمد احمد | 26/8/27 01:07", monthlyRent: 550, overdueAfter: 550, tillDate: "2027-01-01" },
 { id: 630, date: "2026-08-27", tenantName: "محل4 - مزنة علي ساري العنزي", apartment: "ع.تجاري / 43_محل4 سابقا", amount: 2500, type: "تحويل بنكي", description: "حوالة محلية واردة بـSR 2500 | لـ1812 | من6808;محمد مارو أوسين | 26/8/27 03:59", monthlyRent: 0, overdueAfter: 0, tillDate: "2026-09-01" },
@@ -2279,7 +2278,7 @@
 { id: 724, date: "2026-08-03", tenantName: "حسن محمد احمد", apartment: "ع.30 / 1", amount: 1333, type: "تحويل بنكي", description: "حوالة داخلية واردة بـSR 1333 | لـ0364 | من9099;حسن محمد يحي | 26/8/2 01:14", monthlyRent: 1333, overdueAfter: 3.66666666666606, tillDate: "2026-12-15" },
 { id: 725, date: "2026-08-03", tenantName: "إبراهيم احمد محمد خير الله", apartment: "ع.43 / 110", amount: 1050, type: "تحويل بنكي", description: "حوالة داخلية واردة بـSR 1050 | لـ1812 | من7054;ابراهيم خير | 26/8/2 01:44", monthlyRent: 1050, overdueAfter: -1000, tillDate: "2027-01-01" },
 { id: 726, date: "2026-08-03", tenantName: "محمد فريد العيسوي", apartment: "ع.43 / 307", amount: 600, type: "تحويل بنكي", description: "حوالة داخلية واردة بـSR 600 | لـ1812 | من6251;محمد العيسوى | 26/8/2 02:13", monthlyRent: 600, overdueAfter: 0, tillDate: "2027-01-03" },
-{ id: 727, date: "2026-08-03", tenantName: "مصطفى إبراهيم سالم إبراهيم", apartment: "ع.سلطانة / 210", amount: 600, type: "تحويل بنكي", description: "حوالة محلية واردة بـSR 600 | لـ1004 | من6000;MOUSTAFA IBRAHIM SALEM IBRAHIM | 26/8/2 03:27", monthlyRent: 600, overdueAfter: 600, tillDate: "2026-12-13" },
+{ id: 727, date: "2026-08-03", tenantName: "مصطفى إبراهيم سالم إبراهيم", apartment: "ع.سلطانة / 210", amount: 600, type: "تحويل بنكي", description: "حوالة محلية واردة بـSR 600 | لـ1004 | من6000;MOUSTAFA IBRAHIM SALEM IBRAHIM | 26/8/2 03:27", monthlyRent: 600, overdueAfter: 1200, tillDate: "2027-01-13" },
 { id: 728, date: "2026-08-03", tenantName: "أحمد ابو العلا أحمد", apartment: "ع.93 / 9", amount: 1167, type: "تحويل بنكي", description: "حوالة محلية واردة بـSR 1167 | لـ8882 | من0005;AHMED ABOUELELLA ABOUELELLA | 26/8/2 06:32", monthlyRent: 1167, overdueAfter: -4, tillDate: "2027-01-01" },
 { id: 729, date: "2026-08-03", tenantName: "مازن عامر خريص المطيري", apartment: "ع.30 / 5 سابقا", amount: 2163, type: "تحويل بنكي", description: "حوالة داخلية واردة بـSR 2163 | لـ0364 | من6470;عامر المطيري | 26/8/2 06:54", monthlyRent: 0, overdueAfter: 5349.33333333333, tillDate: "2026-11-25" },
 { id: 730, date: "2026-08-03", tenantName: "رعد مهدي الكثيري", apartment: "ع.سلطانة / 404", amount: 650, type: "تحويل بنكي", description: "حوالة محلية واردة بـSR 650 | لـ1004 | من0100;رعد مهدي - الكثيري | 26/8/2 13:28", monthlyRent: 650, overdueAfter: 0, tillDate: "2027-01-01" },
@@ -2335,7 +2334,7 @@
 { id: 780, date: "2026-07-30", tenantName: "احمد حامد زين العابدين", apartment: "ع.43 / 207", amount: 600, type: "تحويل بنكي", description: "حوالة داخلية واردة بـSR 600 | لـ1812 | من3155;محمود الدسوقى | 26/7/30 20:47", monthlyRent: 600, overdueAfter: 600, tillDate: "2027-01-01" },
 { id: 781, date: "2026-07-30", tenantName: "محمد عبداللطيف الحربي", apartment: "ع.43 / 203", amount: 850, type: "منصة إيجار", description: "محمد عبداللطيف شديد الحربي | 10247532009 | رقم الفاتورة: 2601098797427 | في: 2026-07-30 | مبلغ 850 SAR", monthlyRent: 850, overdueAfter: 850, tillDate: "2027-01-01" },
 { id: 782, date: "2026-07-30", tenantName: "فاطمة ثابت حامد الجهني", apartment: "ع.68 / 3", amount: 1500, type: "منصة إيجار", description: "فاطمه ثابت حامد الجهني | 10640859243 | رقم الفاتورة: 2605207261223 | في: 2026-07-30 | مبلغ 1500 SAR", monthlyRent: 1500, overdueAfter: 167, tillDate: "2027-01-01" },
-{ id: 783, date: "2026-07-30", tenantName: "فهد محمد مطر الحربي", apartment: "ع.43 / 204", amount: 850, type: "منصة إيجار", description: "فهد محمد مطر الحربي | 10758547521 | رقم الفاتورة: 2512152654233 | في: 2026-07-30 | مبلغ 850 SAR", monthlyRent: 850, overdueAfter: -850, tillDate: "2026-12-13" },
+{ id: 783, date: "2026-07-30", tenantName: "فهد محمد مطر الحربي", apartment: "ع.43 / 204", amount: 850, type: "منصة إيجار", description: "فهد محمد مطر الحربي | 10758547521 | رقم الفاتورة: 2512152654233 | في: 2026-07-30 | مبلغ 850 SAR", monthlyRent: 850, overdueAfter: 0, tillDate: "2027-01-13" },
 { id: 784, date: "2026-07-30", tenantName: "غانم إبراهيم يحيي الشهراني", apartment: "ع.33 / 3", amount: 1667, type: "منصة إيجار", description: "غانم ابراهيم يحي الشهراني | 10004402471 | رقم الفاتورة: 2604029026966 | في: 2026-07-30 | مبلغ 1667 SAR", monthlyRent: 1667, overdueAfter: 3456, tillDate: "2027-01-01" },
 { id: 785, date: "2026-07-29", tenantName: "موسى صالح عواد الجهني", apartment: "ع.سلطانة / 102", amount: 750, type: "تحويل بنكي", description: "حوالة داخلية واردة بـSR 750 | لـ1004 | من5049;موسى الجهني | 26/7/28 23:02", monthlyRent: 750, overdueAfter: 0, tillDate: "2027-01-01" },
 { id: 786, date: "2026-07-29", tenantName: "محمد مناحي عبدالرحمن القحطاني (ع68)", apartment: "ع.68 / 2", amount: 9000, type: "تحويل بنكي", description: "حوالة داخلية | مبلغ:SR 9000 | الى:0998 | من:تنفيذ قضائى: 401014804624913 | 26/7/29 11:06", monthlyRent: 1500, overdueAfter: -18000, tillDate: "2027-01-01" },
@@ -2627,7 +2626,7 @@
 { id: 86, apartment: "عسلطانة / 207", tenantName: "عاطف أحمد بدر قطب", paymentSystem: "شهري", overdueAmount: 525, tillDate: "2027-01-01", monthlyRent: 650 },
 { id: 87, apartment: "عسلطانة / 208", tenantName: "محمد عوض العمري الحربي", paymentSystem: "شهري", overdueAmount: 750, tillDate: "2027-01-01", monthlyRent: 750 },
 { id: 88, apartment: "عسلطانة / 209", tenantName: "احمد محمد عبدالعزيز أحمد", paymentSystem: "شهري", overdueAmount: 550, tillDate: "2027-01-01", monthlyRent: 550 },
-{ id: 89, apartment: "عسلطانة / 210", tenantName: "مصطفى إبراهيم سالم إبراهيم ", paymentSystem: "شهري", overdueAmount: 600, tillDate: "2026-12-13", monthlyRent: 600 },
+{ id: 89, apartment: "عسلطانة / 210", tenantName: "مصطفى إبراهيم سالم إبراهيم ", paymentSystem: "شهري", overdueAmount: 1200, tillDate: "2027-01-13", monthlyRent: 600 },
 
 
 
@@ -2644,6 +2643,10 @@
 
 { id: 93, apartment: "عسلطانة / 311", tenantName: "محروس احمد محروس عيسى", paymentSystem: "شهري", overdueAmount: 600, tillDate: "2027-01-01", monthlyRent: 600 },
 { id: 94, apartment: "عسلطانة / 312", tenantName: "محمد جودة علي حسن", paymentSystem: "شهري", overdueAmount: 450, tillDate: "2027-01-01", monthlyRent: 450 },
+
+
+
+
 
 
 { id: 95, apartment: "عسلطانة / 405 | 411", tenantName: "احمد عبدالله عارف (غ405 و411)", paymentSystem: "شهري", overdueAmount: 951, tillDate: "2027-01-01", monthlyRent: 1100 },
@@ -2738,7 +2741,7 @@
 [ "ع.43", "201", "محمود فتحي عبدالخالق الجندي ", 1500, "paid", "2027-01-01", 0, "2026-01-01", 12, 18125, 18125 ],
 [ "ع.43", "202", "مصطفى سعد أحمد اللقاني", 900, "paid", "2027-01-01", 0, "2025-11-01", 14, 12600, 12600 ],
 [ "ع.43", "203", "محمد عبداللطيف الحربي", 850, "late", "2027-01-01", 850, "2025-12-01", 13, 11050, 10200 ],
-[ "ع.43", "204", "فهد محمد مطر الحربي", 850, "paid", "2026-12-13", -850, "2026-01-13", 11, 9350, 10200 ],
+[ "ع.43", "204", "فهد محمد مطر الحربي", 850, "paid", "2027-01-13", 0, "2026-01-13", 12, 10200, 10200 ],
 [ "ع.43", "205 سابقا", "اسلام خالد سرور إبراهيم سرور", 0, "paid", "2026-09-01", 0, "2026-01-01", 8, 7200, 7200 ],
 [ "ع.43", "205", "مجاهد ممدوح النفيسي", 900, "late", "2027-01-09", 1800, "2026-09-09", 4, 3800, 2000 ],
 [ "ع.43", "206", "حمد محمد عساف العتيبي", 750, "late", "2027-01-01", 1493, "2025-11-01", 14, 10450, 8958 ],
@@ -2934,7 +2937,7 @@
 [ "ع.سلطانة", "207", "عاطف أحمد بدر قطب", 650, "late", "2027-01-01", 525, "2026-01-01", 12, 7800, 7275 ],
 [ "ع.سلطانة", "208", "محمد عوض العمري الحربي", 750, "late", "2027-01-01", 750, "2026-01-01", 12, 9000, 8250 ],
 [ "ع.سلطانة", "209", "احمد محمد عبدالعزيز أحمد", 550, "late", "2027-01-01", 550, "2026-01-01", 12, 6600, 6050 ],
-[ "ع.سلطانة", "210", "مصطفى إبراهيم سالم إبراهيم ", 600, "late", "2026-12-13", 600, "2025-12-13", 12, 7200, 6600 ],
+[ "ع.سلطانة", "210", "مصطفى إبراهيم سالم إبراهيم ", 600, "late", "2027-01-13", 1200, "2025-12-13", 13, 7800, 6600 ],
 [ "ع.سلطانة", "211", "محمد سعيد محمد الشور", 500, "paid", "2027-01-01", 0, "2026-01-01", 12, 6000, 6000 ],
 [ "ع.سلطانة", "212", "هاني عبدالمولى رجوب", 400, "paid", "2027-01-01", 0, "2026-01-01", 12, 4800, 4800 ],
 [ "ع.سلطانة", "301", "أكمادسودين نسالي سولماري", 700, "paid", "2027-01-01", 0, "2026-01-01", 12, 8400, 8400 ],
@@ -2973,7 +2976,7 @@
 [ "ع.سلطانة", "بدروم1", "إرشاد علي عبدالواحد ", 550, "paid", "2027-01-01", 0, "2025-09-01", 16, 8800, 8800 ],
  ];
 let allTransactionsTable = recentPaymentsTable.map(p => ({ id:p.id, date:p.date, tenantName:p.tenantName, amount:p.amount, type:p.type, description:p.description }));
-const overviewData = { buildingsCount:18, overdueCount:100, amountToBePaid:7262058, amountPaid:6386308, residentialOverdue:145818, commercialOverdue:729931 };
+const overviewData = { buildingsCount:18, overdueCount:100, amountToBePaid:7263508, amountPaid:6386308, residentialOverdue:147268, commercialOverdue:729931 };
 
 let currentModal = null;
 
