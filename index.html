@@ -1550,7 +1550,6 @@
     </div>
     <script>
         const EXPIRY_DATE = "2026-12-17";
-
  let recentPaymentsTable = [
 { id: 1, date: "2026-12-13", tenantName: "محمد الأمين عربي محمد", apartment: "ع.40 / 1", amount: 1083, type: "تحويل بنكي", description: "حوالة داخلية واردة بـSR 1083 | لـ1002 | من4431;محمد الأمين عربي محمد أحمد | 26/12/9 03:19", monthlyRent: 1083, overdueAfter: 1084.39999999999, tillDate: "2027-01-01" },
 { id: 2, date: "2026-12-13", tenantName: "حاتم عبدالحميد السيد ضيف", apartment: "ع.40 / 5", amount: 1500, type: "تحويل بنكي", description: "حوالة داخلية واردة بـSR 1500 | لـ1002 | من3737;حاتم ضيف | 26/12/9 18:04", monthlyRent: 1500, overdueAfter: 0, tillDate: "2027-01-01" },
@@ -2372,7 +2371,7 @@
 { id: 1, apartment: "ع30 / 5 سابقا", tenantName: "مازن عامر خريص المطيري", paymentSystem: "شهري", overdueAmount: 5349, tillDate: "2026-11-25", monthlyRent: 0 },
 
 { id: 2, apartment: "ع30 / 6", tenantName: "عابد مفرج جزاء العوفي", paymentSystem: "سنوي", overdueAmount: 22000, tillDate: "2027-12-05", monthlyRent: 1833 },
-{ id: 3, apartment: "ع30 / 7", tenantName: " سعيد عمر هادي المنهالي", paymentSystem: "نصف سنوي", overdueAmount: 10560, tillDate: "2027-01-01", monthlyRent: 2000 },
+{ id: 3, apartment: "ع30 / 7", tenantName: " سعيد عمر هادي المنهالي", paymentSystem: "نصف سنوي", overdueAmount: 11000, tillDate: "2027-01-01", monthlyRent: 2000 },
 
 
 { id: 4, apartment: "ع30 / 10", tenantName: "محمد مبخوت نوايع المنهالي", paymentSystem: "نصف سنوي", overdueAmount: 2000, tillDate: "2027-02-01", monthlyRent: 2000 },
@@ -2683,7 +2682,7 @@
 [ "ع.30", "5 سابقا", "مازن عامر خريص المطيري", 0, "late", "2026-11-25", 5349, "2025-09-25", 14, 30333, 24984 ],
 [ "ع.30", "5", "محمد خالد حسن طميحي", 2500, "paid", "2027-01-01", 0, "2026-12-01", 1, 2500, 2500 ],
 [ "ع.30", "6", "عابد مفرج جزاء العوفي", 1833, "late", "2027-12-05", 22000, "2025-12-05", 24, 44000, 22000 ],
-[ "ع.30", "7", " سعيد عمر هادي المنهالي", 2000, "late", "2027-01-01", 10560, "2026-01-01", 12, 24000, 13440 ],
+[ "ع.30", "7", " سعيد عمر هادي المنهالي", 2000, "late", "2027-01-01", 11000, "2025-01-01", 24, 48000, 37000 ],
 [ "ع.30", "8", "سعيد عبدون سعيد المنهالي ", 2000, "paid", "2027-03-16", -24000, "2025-09-16", 18, 36000, 60000 ],
 [ "ع.30", "9", "محسن ناصر الدويلة المنهالي", 1833, "paid", "2027-05-01", 0, "2025-11-01", 18, 33000, 33000 ],
 [ "ع.30", "10", "محمد مبخوت نوايع المنهالي", 2000, "late", "2027-02-01", 2000, "2025-08-01", 18, 36000, 34000 ],
@@ -2976,7 +2975,7 @@
 [ "ع.سلطانة", "بدروم1", "إرشاد علي عبدالواحد ", 550, "paid", "2027-01-01", 0, "2025-09-01", 16, 8800, 8800 ],
  ];
 let allTransactionsTable = recentPaymentsTable.map(p => ({ id:p.id, date:p.date, tenantName:p.tenantName, amount:p.amount, type:p.type, description:p.description }));
-const overviewData = { buildingsCount:18, overdueCount:100, amountToBePaid:7263508, amountPaid:6386308, residentialOverdue:147268, commercialOverdue:729931 };
+const overviewData = { buildingsCount:18, overdueCount:100, amountToBePaid:7287508, amountPaid:6409868, residentialOverdue:147708, commercialOverdue:729931 };
 
 let currentModal = null;
 
